@@ -6,9 +6,9 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sumitku2938k&label=Profile%20views&color=0e75b6&style=flat" alt="sumitku2938k" /> </p>
 
 
-- 🔭 I’m currently working on **airbnb clone**
+- 🔭 I’m currently building Jobify, an AI-powered career platform that connects job seekers, recruiters, and intelligent hiring tools.
 
-- 🌱 I’m currently learning **React.js, Tailwind CSS**
+- 🌱 I’m currently learning Next.js and exploring full-stack development with the modern React ecosystem.
 
 - 👨‍💻 All of my projects are available at [My Portfolio](https://portfolio-sumitku2938k.vercel.app/)
 
