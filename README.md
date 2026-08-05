@@ -16,8 +16,6 @@
 
 - 📫 How to reach me **sumitku2938k@gmail.com**
 
-- 📄 Know about my experiences [Link will be updated soon]
-
 - ⚡ Fun fact **I think I’m funny — my console.log() agrees, but the browser keeps ignoring my jokes 😅**
 
 # 💻 Tech Stack:
