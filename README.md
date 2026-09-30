@@ -10,7 +10,7 @@
 
 - 🌱 I’m currently learning Next.js and exploring full-stack development with the modern React ecosystem.
 
-- 👨‍💻 All of my projects are available at [My Portfolio](https://portfolio-sumitku2938k.vercel.app/)
+- 👨‍💻 All of my projects are available at [My Portfolio](https://www.sumit-portfolio.me/)
 
 - 💬 Ask me about **Web development, JavaScript, Node.js, Express.js, EJS, MongoDB, SQL, or anything about building full-stack apps, clone projects like Airbnb, or integrating AI into web platforms. Always happy to share what I know and learn together!**
 
