@@ -34,12 +34,12 @@
   <img src="https://streak-stats.demolab.com/?user=Sumitku2938k&theme=tokyonight&hide_border=true" />
 </p>
 
----
+<!-- ---
 
 ## 📈 Contribution Activity
 <p align="center">
   <img src="https://github-readme-activity-graph-sumit-amber.vercel.app/graph?username=Sumitku2938k&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
+</p> -->
 
 ---
 
